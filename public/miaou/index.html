@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Pour Lucile</title>
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#061d1e">
+<link rel="preload" as="image" href="/miaou/img/portrait.webp">
+<link rel="preload" as="image" href="/miaou/img/nuit.webp">
+<style>
+/* Couleurs prises sur Berlioz. iris, fourrure, truffe. */
+@font-face{font-family:"DM Sans";src:url(/miaou/img/dmsans.woff) format("woff");font-weight:100 1000;font-display:swap}
+:root{color-scheme:dark;--nuit:#061d1e;--iris:#0e3a3b;--iris2:#1f5f5e;--oeil:#7fc0b8;--poil:#f0dfca;--truffe:#eda79b;--gx:max(22px,env(safe-area-inset-left,0px),env(safe-area-inset-right,0px));--bas:calc(100lvh - 100svh + env(safe-area-inset-bottom,0px) + 30px)}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--nuit);color:var(--poil);font:500 18px/1.45 "DM Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul{margin:0;padding:0}
+h1,h2,.gros{font-weight:900;font-size:clamp(46px,14.2vw,112px);line-height:.94;letter-spacing:-.045em;text-wrap:balance}
+img,svg{display:block}
+.scene{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden}
+.plein{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bas{position:absolute;left:var(--gx);right:var(--gx);bottom:var(--bas);max-width:720px}
+.bas p,.sous{margin-top:14px;font-size:clamp(18px,4.9vw,24px);line-height:1.35;max-width:26em;text-wrap:pretty}
+:focus-visible{outline:3px solid var(--truffe);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#yeux{height:100lvh;background:var(--nuit)}
+.anim #yeux{height:340vh;height:340lvh}
+#photo{position:absolute;left:50%;top:0;height:100%;aspect-ratio:1152/2048;translate:-50% 0;transform-origin:0 0;will-change:transform}
+.anim #photo{left:0;translate:none}
+#photo>*{position:absolute;inset:0;width:100%;height:100%}
+#voile,#nuit,#noir{display:none}.anim #voile,.anim #nuit,.anim #noir{display:block}
+#noir{background:var(--nuit)}
+#yeux .ombre{position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#061d1ee6 72%)}
+#dit1{display:none}.anim #dit1{display:block}
+#dit1,#dit2{will-change:opacity,transform}
+#fleche{position:absolute;left:50%;bottom:calc(var(--bas) - 14px);translate:-50% 0;width:30px;animation:tape 1.7s ease-in-out infinite;display:none}
+.anim #fleche{display:block}
+@keyframes tape{0%,60%,100%{transform:none}30%{transform:translateY(9px)}}
+</style>
+<section id="yeux">
+  <div class="scene">
+    <div id="photo">
+      <img src="/miaou/img/portrait.webp" alt="Berlioz, un chat crème à poils longs et aux yeux bleu-vert, regarde sur le côté" width="1152" height="2048">
+      <img id="nuit" src="/miaou/img/nuit.webp" alt="" width="1152" height="2048">
+      <svg id="voile" viewBox="0 0 1152 2048" aria-hidden="true"><path id="paupieres" fill="#1a2c2d" d=""/></svg>
+      <div id="noir"></div>
+    </div>
+    <div class="ombre" id="ombre"></div>
+    <div class="bas" id="dit1" style="bottom:calc(var(--bas) + 52px)"><h1>Lucile</h1><p>Quelqu’un t’observe.</p></div>
+    <div class="bas" id="dit2"><h2>C’est Berlioz</h2><p>Il fait semblant de ne pas te voir mais il a une annonce à te faire.</p></div>
+    <svg id="fleche" viewBox="0 0 40 40" fill="#7fc0b8" aria-hidden="true"><use href="#patte"/></svg>
+  </div>
+</section>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="patte" viewBox="0 0 40 40"><path d="M20 19c5 0 10.500 5 10.500 10.300 0 3.700-2.700 5.700-5.700 5.700-2 0-3-.8-4.800-.8s-2.800.8-4.800.8c-3 0-5.700-2-5.700-5.700C9.500 24 15 19 20 19z"/><ellipse cx="7.200" cy="18.500" rx="3.700" ry="5" transform="rotate(-24 7.200 18.500)"/><ellipse cx="15" cy="10.500" rx="3.900" ry="5.400" transform="rotate(-7 15 10.500)"/><ellipse cx="25" cy="10.500" rx="3.900" ry="5.400" transform="rotate(7 25 10.500)"/><ellipse cx="32.800" cy="18.500" rx="3.700" ry="5" transform="rotate(24 32.800 18.500)"/></symbol></svg>
+
+<style>
+#pattes{position:relative;background:var(--iris);padding:34vh var(--gx) 30vh;overflow:clip}
+#pattes .gros{position:relative;max-width:min(9.2em,100%);margin-inline:auto}
+#pattes .gros+.gros{margin-top:62vh}
+#pattes .gros>span{display:block;font-size:clamp(18px,4.9vw,24px);font-weight:500;line-height:1.35;letter-spacing:0;margin-top:14px;max-width:22em;text-wrap:pretty}
+#piste{position:absolute;inset:0;width:100%;height:100%}
+#piste use{fill:var(--iris2);transition:opacity .16s}
+.anim #piste use{opacity:0}.anim #piste use.on{opacity:1}
+</style>
+<section id="pattes">
+  <svg id="piste" aria-hidden="true"></svg>
+  <p class="gros">Il a bien réfléchi</p>
+  <p class="gros">Il veut devenir mannequin</p>
+  <p class="gros">Son book est déjà prêt<span>Il l’a fait tout seul. Ça se voit un peu.</span></p>
+</section>
+
+<style>
+#book{background:var(--iris)}
+#book .scene::after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,#061d1ef0 78%)}
+#book .bas{z-index:1}
+#book .tient{height:100vh;height:100lvh}
+.anim #book{height:330vh;height:330lvh}
+.anim #book .pile{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden}
+.anim #book .tient{position:absolute;inset:0;height:auto;will-change:transform}
+.anim #book .tient+.tient{box-shadow:0 -22px 60px #061d1ecc}
+.anim #book .scene{position:absolute;inset:0;height:auto}
+#book img{will-change:transform}
+#book .haut .bas{bottom:auto;top:calc(env(safe-area-inset-top,0px) + 40px)}
+#book .haut::after{inset:0 0 56%;background:linear-gradient(#061d1ef5 38%,#061d1eb8 62%,transparent)}
+</style>
+<section id="book">
+  <div class="pile">
+  <div class="tient"><div class="scene haut"><img class="plein" src="/miaou/img/canape.webp" alt="Berlioz dort sur le dos au milieu du canapé, les quatre pattes en l’air" loading="lazy" style="object-position:50% 46%">
+    <div class="bas"><h2>La pose naturelle</h2><p>Aucune retouche. Aucune dignité non plus.</p></div></div></div>
+  <div class="tient"><div class="scene"><img class="plein" src="/miaou/img/sieste.webp" alt="Berlioz dort étalé sur le dossier du canapé, les pattes en avant" loading="lazy" style="object-position:27% 62%">
+    <div class="bas"><h2>L’endurance</h2><p>Il tient la pose des heures. Surtout celle-là.</p></div></div></div>
+  </div>
+</section>
+
+<style>
+#avant{position:relative;z-index:1;margin-block:-1px;background:var(--iris);padding:0 var(--gx)}
+#avant>div{max-width:720px;margin:auto;min-height:100vh;min-height:100lvh;display:flex;flex-direction:column;justify-content:center}
+.anim #avant{height:185vh;height:185lvh}
+.anim #avant>div{position:sticky;top:0;height:100vh;height:100lvh;min-height:0}
+#viseur{position:relative;z-index:1;background:#000}
+#viseur .scene{height:100vh;height:100lvh}
+.anim #viseur{height:500vh;height:500lvh}
+#cadre{position:absolute;inset:0;margin:auto;max-width:calc(100lvh*.66)}
+#vue{position:absolute;left:14px;right:14px;top:calc(env(safe-area-inset-top,0px) + 18px);bottom:calc(var(--bas) + 146px);border-radius:20px;overflow:hidden;background:#111}
+#collimateurs{position:absolute;left:50%;top:46%;width:62%;aspect-ratio:1.15;translate:-50% -50%;display:grid;grid-template-columns:repeat(3,1fr);place-items:center}
+#collimateurs i{width:11px;height:11px;border:1.5px solid #ffffff73}
+#af{position:absolute;left:0;top:0;width:60px;height:60px;border:3px solid #fff;border-radius:3px;will-change:transform;display:none}
+.anim #af{display:block}
+#af.net{border-color:#4dff8a}
+#regl{position:absolute;left:0;right:0;bottom:calc(var(--bas) + 98px);display:flex;justify-content:center;gap:22px;color:#7dff9a;font-size:17px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.04em}
+#pt{opacity:.18}#pt.net{opacity:1}
+#declic{position:absolute;left:50%;bottom:calc(var(--bas) + 10px);translate:-50% 0;width:min(300px,calc(100% - 44px));min-height:66px;border:0;border-radius:16px;background:#22292b;color:#fff;font:800 20px/1.2 "DM Sans",system-ui,sans-serif;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:background .3s,color .3s}
+#declic.net{background:var(--truffe);color:var(--nuit)}
+#declic:active{transform:translateY(2px)}
+#reflex{position:absolute;inset:0;background:var(--iris);display:none}
+.anim #reflex{display:block}
+#boitier{position:absolute;left:50%;top:33%;width:min(100vw,56lvh,600px);height:auto;translate:-50% -50%}
+#iris{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#fondu{position:absolute;inset:0;background:var(--truffe);opacity:0;pointer-events:none}
+#flash{position:fixed;inset:0;z-index:9;background:#fff;opacity:0;pointer-events:none}
+</style>
+<section id="avant"><div>
+  <p class="gros">Mais il lui manque un vrai photographe</p>
+  <p class="sous">Ça tombe bien. On en a un dans la famille.</p>
+</div></section>
+<section id="viseur">
+  <div class="scene">
+    <div id="cadre">
+      <div id="vue">
+        <img class="plein" id="net" src="/miaou/img/viseur.webp" alt="Berlioz vu dans le viseur du reflex">
+        <img class="plein" id="flou1" src="/miaou/img/flou1.webp" alt="" style="opacity:0">
+        <img class="plein" id="flou2" src="/miaou/img/flou2.webp" alt="" style="opacity:0">
+        <div id="collimateurs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div id="af"></div>
+      </div>
+      <div id="regl" aria-hidden="true"><span>250</span><span>F1.8</span><span>ISO 400</span><span id="pt">●</span></div>
+      <button id="declic" type="button">Déclencher</button>
+    </div>
+    <div id="reflex">
+      <svg id="boitier" viewBox="0 0 400 300" role="img" aria-label="Un appareil photo reflex vu de face">
+        <defs><radialGradient id="verre" cx=".36" cy=".32" r=".85"><stop offset="0" stop-color="#3a918c"/><stop offset=".5" stop-color="#0d3233"/><stop offset="1" stop-color="#020606"/></radialGradient>
+        <linearGradient id="capot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#333c40"/><stop offset="1" stop-color="#171c1e"/></linearGradient></defs>
+        <ellipse cx="200" cy="270" rx="172" ry="11" fill="#061d1e" opacity=".6"/>
+        <rect x="182" y="40" width="46" height="11" rx="2" fill="#0c1011"/>
+        <path d="M144 98 170 50h70l26 48z" fill="url(#capot)"/>
+        <rect x="286" y="72" width="52" height="22" rx="6" fill="#20272a"/><path d="M296 72v22M306 72v22M316 72v22M326 72v22" stroke="#12171a" stroke-width="3"/>
+        <rect x="56" y="70" width="44" height="22" rx="10" fill="#eda79b"/>
+        <rect x="36" y="88" width="328" height="176" rx="24" fill="#171c1e"/>
+        <path d="M36 112a24 24 0 0 1 24-24h280a24 24 0 0 1 24 24v8H36z" fill="#2a3235"/>
+        <rect x="36" y="88" width="86" height="176" rx="24" fill="#20272a"/>
+        <path d="M54 134v104M68 134v104M82 134v104M96 134v104" stroke="#161b1d" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="136" cy="118" r="6" fill="#7fc0b8"/>
+        <rect x="318" y="206" width="30" height="40" rx="6" fill="#20272a"/>
+        <circle cx="205" cy="178" r="93" fill="#0b0e0f"/>
+        <circle cx="205" cy="178" r="85" fill="#262d30"/>
+        <circle cx="205" cy="178" r="80" fill="none" stroke="#0f1314" stroke-width="7" stroke-dasharray="4 5"/>
+        <circle cx="205" cy="178" r="72" fill="#0d1011"/>
+        <circle cx="205" cy="178" r="64" fill="#1b2123"/>
+        <circle cx="205" cy="178" r="56" fill="url(#verre)"/>
+        <circle cx="205" cy="178" r="30" fill="#020606"/>
+        <path d="M166 152a48 48 0 0 1 40-24" stroke="#fff" stroke-opacity=".38" stroke-width="7" fill="none" stroke-linecap="round"/>
+        <circle cx="232" cy="208" r="5" fill="#fff" opacity=".2"/>
+      </svg>
+      <div class="bas"><h2>Je sors l’appareil photo</h2><p>Regarde dans le viseur.</p></div>
+    </div>
+    <svg id="iris" aria-hidden="true"><path fill="#000" fill-rule="evenodd"/></svg>
+    <div id="fondu"></div>
+  </div>
+</section>
+<div id="flash"></div>
+
+<style>
+#tirage{position:relative;z-index:1;margin-top:-1px;background:var(--truffe);color:var(--iris)}
+#tirage .scene{height:100vh;height:100lvh}
+.anim #tirage{height:400vh;height:400lvh}
+#fente{position:absolute;left:50%;top:calc(env(safe-area-inset-top,0px) + 44px);z-index:2;width:min(80vw,360px);height:92px;translate:-50% 0;border-radius:20px 20px 14px 14px;background:radial-gradient(circle at calc(100% - 26px) 20px,#4dff8a 5px,transparent 6px),linear-gradient(90deg,#7fc0b8 0 34px,transparent 34px) 22px 16px/60px 8px no-repeat,linear-gradient(#134042 0 42%,#0a2a2b 42%);box-shadow:0 14px 22px -10px #7a3a3080;display:none;will-change:transform}
+.anim #fente{display:block}
+#fente::after{content:"";position:absolute;left:9%;right:9%;bottom:12px;height:10px;border-radius:5px;background:#020a0a}
+#fente::before{content:"";position:absolute;left:16%;right:16%;top:-24px;height:24px;border-radius:8px 8px 0 0;background:linear-gradient(#fff 0 5px,#e6efec 5px 9px,#fff 9px 14px,#dcebe7 14px)}
+#tirage{--fs:clamp(44px,13vw,96px);--w:min(52vw,330px,calc((100svh - 312px - 2.900*var(--fs))/1.940))}
+#compo{position:absolute;inset:calc(env(safe-area-inset-top,0px) + 136px) 0 var(--bas);display:flex;flex-direction:column;justify-content:center}
+#pose{position:relative;flex:none;width:var(--w);aspect-ratio:3/4.2;margin:calc(var(--w)*.266 + 56px) auto calc(var(--w)*.266);transform-origin:50% -42%}
+#baguette{position:absolute;inset:-19%;border:10px solid #0a2a2b;background:#fff;box-shadow:0 18px 26px -10px #7a3a3066,inset 0 2px 6px #0003}
+#ficelle{position:absolute;left:50%;top:calc(-19% - 48px);width:74%;height:49px;translate:-50% 0;background:linear-gradient(to bottom right,transparent 49%,#0e3a3b 49.400%,#0e3a3b 50.600%,transparent 51%) left/50% 100% no-repeat,linear-gradient(to bottom left,transparent 49%,#0e3a3b 49.400%,#0e3a3b 50.600%,transparent 51%) right/50% 100% no-repeat}
+#ficelle::after{content:"";position:absolute;left:50%;top:-5px;width:11px;height:11px;border-radius:50%;translate:-50% 0;background:var(--iris)}
+#epreuve{position:absolute;inset:0;background:#fff;padding:5.500%;box-shadow:0 10px 18px -8px #00000059;will-change:transform}
+#epreuve img{width:100%;height:100%;object-fit:cover}
+#reflet{position:absolute;inset:-19%;overflow:hidden;pointer-events:none}
+#reflet i{position:absolute;top:-20%;bottom:-20%;left:0;width:36%;background:linear-gradient(100deg,transparent,#ffffffa6,transparent);transform:translateX(-150%)}
+.titres{flex:none;display:grid;margin-top:30px;padding-inline:var(--gx);text-align:center}
+.titres h2{grid-area:1/1;align-self:start;font-size:var(--fs);will-change:opacity}
+.titres h2:not(:last-child){opacity:0}
+@media(min-width:900px){#tirage{--fs:clamp(40px,5vw,64px)}}
+</style>
+<section id="tirage">
+  <div class="scene">
+    <div id="fente" aria-hidden="true"></div>
+    <div id="compo">
+    <div id="pose">
+      <div id="ficelle"></div>
+      <div id="baguette"></div>
+      <div id="epreuve"><img src="/miaou/img/viseur.webp" alt="Le portrait de Berlioz imprimé puis encadré"></div>
+      <div id="reflet" aria-hidden="true"><i></i></div>
+    </div>
+    <div class="titres"><h2>Ça s’imprime</h2><h2>Ça s’encadre</h2><h2>Et ça s’accroche chez toi</h2></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#cadeau{position:relative;z-index:1;margin-top:-1px;background:var(--truffe);color:var(--iris);padding:0 var(--gx);overflow:clip}
+#annonce{min-height:100vh;min-height:100lvh;display:flex;flex-direction:column;justify-content:center;padding-block:40px}
+.anim .tienta{height:230vh;height:230lvh}
+.anim #annonce{position:sticky;top:0;height:100vh;height:100lvh;min-height:0}
+#annonce .sous{will-change:opacity,transform}
+#cadeau>*{max-width:760px;margin-inline:auto}
+#cadeau .sous{font-size:clamp(20px,5.400vw,28px)}
+#cadeau .sous+.sous{margin-top:.7em}
+#mur{display:flex;gap:20px;padding:8vh 0 13vh;align-items:flex-start}
+#mur .col{flex:1;display:flex;flex-direction:column;gap:78px}
+#mur .col:first-child{flex:1.24}
+#mur .col:last-child{margin-top:40px}
+.sort{margin-left:-46%}.sort p{margin-left:46%}
+.tableau{position:relative;transform-origin:50% -46px;will-change:transform}
+.tableau::before{content:"";position:absolute;left:50%;top:-46px;width:62%;height:47px;translate:-50% 0;background:linear-gradient(to bottom right,transparent 49%,#0e3a3b 49.400%,#0e3a3b 50.600%,transparent 51%) left/50% 100% no-repeat,linear-gradient(to bottom left,transparent 49%,#0e3a3b 49.400%,#0e3a3b 50.600%,transparent 51%) right/50% 100% no-repeat}
+.tableau::after{content:"";position:absolute;left:50%;top:-51px;width:10px;height:10px;border-radius:50%;translate:-50% 0;background:var(--iris)}
+.bois{background:#fff;border:9px solid #0a2a2b;padding:11%;box-shadow:0 14px 22px -8px #7a3a3066,inset 0 2px 6px #0003}
+.bois>*{display:block;width:100%;height:100%;object-fit:cover}
+.vide{background:#dcebe7;display:grid!important;place-items:center}
+.vide svg{width:34%;fill:#a9cdc6}
+.tableau p{margin-top:12px;font-weight:700;font-size:16px;line-height:1.25;text-align:center;text-wrap:balance}
+.f1 .bois{aspect-ratio:3/4.200}.f2 .bois{aspect-ratio:1}.f3 .bois{aspect-ratio:4/3}.f4 .bois{aspect-ratio:3/3.800}
+#cadeau h3{font-weight:900;font-size:clamp(30px,8.600vw,56px);line-height:1;letter-spacing:-.035em;padding-bottom:12vh;text-wrap:balance}
+</style>
+<section id="cadeau">
+  <div class="tienta"><div id="annonce">
+  <h2>Je vous offre une séance photo</h2>
+  <p class="sous">À toi et à Berlioz.</p>
+  <p class="sous">Je vous photographie. J’imprime les plus belles. Je les encadre.</p>
+  <p class="sous">Toi tu donnes tes dates. Lui il fera ce qu’il veut comme d’habitude.</p>
+  </div></div>
+  <div id="mur">
+    <div class="col">
+      <div class="tableau f1"><div class="bois"><img src="/miaou/img/viseur.webp" alt="Le portrait de Berlioz dans un cadre" loading="lazy"></div><p>Celle que tu viens de prendre</p></div>
+      <div class="tableau f3 sort"><div class="bois"><div class="vide"><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#patte"/></svg></div></div><p>Lui qui sort du cadre</p></div>
+      <div class="tableau f2"><div class="bois"><div class="vide"><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#patte"/></svg></div></div><p>Sa patte et rien d’autre</p></div>
+    </div>
+    <div class="col">
+      <div class="tableau f2"><div class="bois"><div class="vide"><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#patte"/></svg></div></div><p>Vous deux</p></div>
+      <div class="tableau f3"><div class="bois"><div class="vide"><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#patte"/></svg></div></div><p>Lui de dos. Il n’a pas arrêté de bouger.</p></div>
+      <div class="tableau f4"><div class="bois"><div class="vide"><svg viewBox="0 0 40 40" aria-hidden="true"><use href="#patte"/></svg></div></div><p>La seule où il regarde l’objectif</p></div>
+    </div>
+  </div>
+  <h3>Il ne manque plus que les photos</h3>
+</section>
+
+<style>
+#date{position:relative;z-index:1;background:var(--iris)}
+#rdv{min-height:100vh;min-height:100lvh;display:flex;flex-direction:column;padding:0 var(--gx) calc(var(--bas) + 10px);overflow:clip}
+.anim #rdv{position:sticky;top:0}
+.anim .cale{height:70vh;height:70lvh}
+#pendu{--l:min(104vw,56lvh,620px);width:var(--l);flex:none;margin:calc(var(--l)*-.43) auto 0;position:relative;left:50%;translate:-50% 0;margin-left:0}
+#pendu img{width:100%;height:auto;will-change:transform}
+#date .col{width:100%;max-width:560px;margin:auto;padding-top:26px}
+#ajout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:10px;margin-top:26px}
+#plus{grid-column:1/-1}
+#heure{height:58px;width:100%;border:2px solid var(--iris);border-radius:14px;background:#fff8ee url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%230e3a3b' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") right 14px center/12px no-repeat;color:var(--iris);font:600 18px "DM Sans",system-ui,sans-serif;padding:0 34px 0 14px;-webkit-appearance:none;appearance:none}
+#liste small{display:block;font-size:17px;font-weight:600;letter-spacing:0;margin-top:3px}
+#ajout label{grid-column:1/-1;font-size:18px;line-height:1.35;text-wrap:balance}
+#jour{height:58px;width:100%;border:2px solid var(--oeil);border-radius:14px;background:#0a2c2d;color:var(--poil);font:600 18px "DM Sans",system-ui,sans-serif;padding:0 14px;color-scheme:dark;-webkit-appearance:none;appearance:none;text-align:left}
+#jour::-webkit-date-and-time-value{text-align:left}
+#champ{position:relative;display:block}
+#champ span{position:absolute;left:16px;top:0;line-height:58px;font-weight:600;color:var(--poil);pointer-events:none;display:none}
+#champ.videe span{display:block}#champ.videe #jour:not(:focus){color:transparent}#champ.videe #jour:focus+span{display:none}
+@supports (-webkit-touch-callout:none){#champ.videe #jour:focus+span{display:block}}
+.bt{border:0;border-radius:14px;font:800 18px/1.2 "DM Sans",system-ui,sans-serif;min-height:58px;padding:0 20px;cursor:pointer;touch-action:manipulation}
+#plus{background:var(--oeil);color:var(--nuit)}
+#liste{list-style:none;margin-top:18px}
+#liste li{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:2px solid var(--iris2);padding:8px 0;font-weight:900;font-size:clamp(23px,6.600vw,32px);letter-spacing:-.025em;line-height:1.1}
+#liste li:last-child{border-bottom:2px solid var(--iris2)}
+#liste button{flex:none;width:44px;height:44px;border:0;border-radius:50%;background:var(--iris2);color:var(--poil);font:600 24px/1 "DM Sans",sans-serif;cursor:pointer}
+#info{min-height:1.45em;margin-top:12px;color:var(--truffe);font-weight:700;font-size:17px}
+#apercu[hidden]{display:none}
+#sms{background:var(--poil);color:var(--nuit);border-radius:22px 22px 6px 22px;padding:16px 18px;margin:8px 0 18px auto;max-width:92%;width:fit-content;font-size:18px}
+#envoi{display:flex;align-items:center;justify-content:center;width:100%;min-height:66px;background:var(--truffe);color:var(--nuit);font-size:20px;text-decoration:none;text-align:center}
+#copie{background:none;color:var(--poil);text-decoration:underline;text-underline-offset:4px;font-weight:600;font-size:16px;min-height:48px;width:100%;margin-top:6px}
+#date{background:var(--poil);color:var(--iris)}
+#jour{border-color:var(--iris);background:#fff8ee;color:var(--iris);color-scheme:light}
+#champ span{color:var(--iris)}
+#plus{background:var(--iris);color:var(--poil)}
+#liste li,#liste li:last-child{border-color:#d6bfa3}
+#liste button{background:var(--iris);color:var(--poil)}
+#info{color:#a13d2b}
+#sms{background:var(--iris);color:var(--poil)}
+#envoi{background:var(--iris);color:var(--poil)}
+#copie{color:var(--iris)}
+#fin{position:relative;z-index:1;height:100vh;height:100lvh;overflow:hidden;background:var(--nuit)}
+#fin::after{content:"";position:absolute;inset:38% 0 0;background:linear-gradient(transparent,#061d1ef2 70%)}
+#fin .bas{z-index:1}
+</style>
+<section id="date">
+  <div id="rdv">
+  <div id="pendu"><img src="/miaou/img/berlioz-suspendu.webp" alt="Berlioz la tête en bas tend la patte" width="1100" height="1216"></div>
+  <div class="col">
+    <h2>Tu es dispo quand&nbsp;?</h2>
+    <form id="ajout">
+      <label for="jour">Ajoute un ou plusieurs créneaux. Je m’adapte.</label>
+      <span id="champ"><input type="date" id="jour" name="jour"><span aria-hidden="true">Choisir un jour</span></span>
+      <select id="heure" name="heure" aria-label="Horaire">
+        <option value="">Heure libre</option><option value="matin">Matin</option><option value="aprem">Après-midi</option><option value="soir">Soirée</option>
+        <option>9h</option><option>10h</option><option>11h</option><option>12h</option><option>13h</option><option>14h</option><option>15h</option><option>16h</option><option>17h</option><option>18h</option><option>19h</option><option>20h</option>
+      </select>
+      <button class="bt" id="plus" type="submit">Ajouter ce créneau</button>
+    </form>
+    <p id="info" role="status"></p>
+    <ul id="liste" aria-label="Tes dates"></ul>
+    <div id="apercu" hidden>
+      <p style="margin-top:26px">Ton message est déjà écrit.</p>
+      <p id="sms"></p>
+      <a class="bt" id="envoi" href="#date" target="_blank" rel="noopener">Envoyer à Paul sur WhatsApp</a>
+      <button class="bt" id="copie" type="button">Copier le message</button>
+    </div>
+  </div>
+  </div>
+  <div class="cale"></div>
+</section>
+<section id="fin">
+  <img class="plein" src="/miaou/img/portrait.webp" alt="" loading="lazy" style="object-position:62% 30%">
+  <div class="bas"><h2>Joyeux Noël Lucile</h2>
+  <p>Garde ce lien. Après la séance tes photos t’attendront ici.</p>
+  <p style="font-weight:800">Ton frère Paul</p></div>
+</section>
+
+<script>
+{
+const $=s=>document.querySelector(s), root=document.documentElement;
+const borne=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)), mix=(a,b,t)=>a+(b-a)*t;
+const part=(p,a,b)=>{const t=borne((p-a)/(b-a));return t*t*(3-2*t)};
+const calme=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(!calme)root.classList.add('anim');
+
+/* ---------- mesures ---------- */
+let W=0,H=0,yeux={},vis={},pas=[];
+const scene=$('#yeux .scene'), photo=$('#photo'), vue=$('#vue'), piste=$('#piste'), sPattes=$('#pattes');
+const reflex=$('#reflex'), pose=$('#pose'), fente=$('#fente'), sTir=$('#tirage');let cam={S:1},tir={};
+function mesure(){
+  W=scene.clientWidth;H=scene.clientHeight;
+  if(!calme){
+    const s=Math.max(W/1152,H/2048),w=1152*s,h=2048*s,x=(W-w)*.62,y=(H-h)*.40;   // cadrage du portrait
+    photo.style.cssText+=`;width:${w}px;height:${h}px;aspect-ratio:auto`;
+    yeux={x,y,cx:x+703*s,cy:y+892*s,z:Math.min(2.1,W*.80/(224*s))};
+  }
+  const cw=vue.clientWidth,ch=vue.clientHeight,k=Math.max(cw/780,ch/1170);     // oeil dans le viseur
+  vis={cw,ch,x:(cw-780*k)/2+326*k,y:(ch-1170*k)/2+357*k,t:Math.max(46,92*k)};
+  if(!calme){
+    reflex.style.transform='';const b=$('#boitier').getBoundingClientRect(),o=reflex.getBoundingClientRect();     // centre de l'objectif
+    cam={S:Math.hypot(W,H)/2/(b.width*30/400)*1.2};reflex.style.transformOrigin=`${(b.left-o.left+b.width*205/400).toFixed(1)}px ${(b.top-o.top+b.height*178/300).toFixed(1)}px`;
+    pose.style.transform='';const q=pose.getBoundingClientRect(),g=fente.parentElement.getBoundingClientRect();
+    const fb=fente.offsetTop+fente.offsetHeight;tir={dep:fb+24-(q.bottom-g.top),haut:q.top-g.top-(fb-16)};                                                            // le tirage dépasse à peine de la fente
+  }
+  trace();
+}
+/* ---------- pattes ---------- */
+function trace(){
+  const h=sPattes.offsetHeight,w=sPattes.clientWidth,t=borne(w*.13,46,84),pasY=t*.98,n=Math.floor(h/pasY);
+  const X=y=>w*(.5+.33*Math.sin(y/h*Math.PI*4.300+.6));
+  piste.setAttribute('viewBox',`0 0 ${w} ${h}`);pas=[];let out='';
+  const r0=sPattes.getBoundingClientRect(),textes=[...sPattes.querySelectorAll('.gros')].map(e=>{const g=document.createRange();g.selectNodeContents(e);const q=g.getBoundingClientRect();return [q.left-r0.left-t*.6,q.top-r0.top-t*.6,q.right-r0.left+t*.6,q.bottom-r0.top+t*.6]});
+  for(let i=0;i<n;i++){
+    const y=i*pasY+t*.4,a=Math.atan2(X(y+9)-X(y-9),18),c=i%2?1:-1,x=X(y)+c*t*.42*Math.cos(a);
+    if(textes.some(q=>x>q[0]&&x<q[2]&&y>q[1]&&y<q[3]))continue;
+    out+=`<use href="#patte" x="${-t/2}" y="${-t/2}" width="${t}" height="${t}" transform="translate(${x.toFixed(1)} ${(y-c*t*.42*Math.sin(a)).toFixed(1)}) rotate(${(180-a*57.300).toFixed(1)})"/>`;pas.push(y);
+  }
+  piste.innerHTML=out;
+}
+/* ---------- yeux ---------- */
+const O=[{a:[583,884],b:[683,917],h:[[608,850],[670,860]],l:[[662,948],[598,938]]},{a:[750,899],b:[826,867],h:[[756,844],[810,836]],l:[[828,914],[780,930]]}];
+let ouv=0,dernierOuv=-1;
+function paupieres(o){
+  if(Math.abs(o-dernierOuv)<.002)return;dernierOuv=o;
+  let d='';                                                              // paupière qui descend sur chaque oeil
+  if(o<.995)for(const e of O){const m=(p,q)=>[mix(p[0],q[0],o).toFixed(1),mix(p[1],q[1],o).toFixed(1)];
+    d+=`M${e.a}C${e.h[0]} ${e.h[1]} ${e.b}C${m(e.l[0],e.h[1])} ${m(e.l[1],e.h[0])} ${e.a}Z`}
+  $('#paupieres').setAttribute('d',d);
+}
+/* ouverture puis clignements */
+const t0=performance.now();let noir=$('#noir');
+const cil=(t,c)=>{const d=Math.abs(t-c);return d<130?d/130:1};
+const regard=t=>t<700?0:t<2000?part((t-700)/1300,0,1):cil((t-2000)%5200,3400);
+
+/* ---------- boucle ---------- */
+const sYeux=$('#yeux'),sVis=$('#viseur'),sDate=$('#date'),pendu=$('#pendu img'),af=$('#af'),declic=$('#declic'),irisP=$('#iris path'),caps=[...document.querySelectorAll('#tirage h2')];let pret=null;
+const tabs=[...document.querySelectorAll('.tableau')].map((el,i)=>({el,a:0,v:0,k:[.016,.022,.019][i%3],s:[1,-1.300,1.100,-1,1.200,-1.100][i%6]}));
+let sy=scrollY,pris=false,tape=0;
+const sAv=$('#avant'),avS=$('#avant .sous');
+const sAnn=$('.tienta'),lignes=[...document.querySelectorAll('#annonce .sous')];
+const sBook=$('#book'),bk=[...document.querySelectorAll('#book .tient')].map(el=>({el,im:el.querySelector('img'),tx:el.querySelector('.bas')}));
+const avance=(el,h)=>{const r=el.getBoundingClientRect();return borne(-r.top/Math.max(1,r.height-h))};
+function trou(r,rot){                                                    // diaphragme à 7 lames
+  const x=W/2,y=H/2,n=7;let d=`M0 0H${W}V${H}H0Z`;
+  if(r>1){for(let i=0;i<n;i++){const a=rot+i*2*Math.PI/n;d+=(i?'L':'M')+(x+r*Math.cos(a)).toFixed(1)+' '+(y+r*Math.sin(a)).toFixed(1)}d+='Z'}
+  return d;
+}
+let ferme=0;                                                             // 0 ouvert, 1 fermé (déclic au doigt)
+function image(t){
+  const y=scrollY,dy=y-sy;sy=y;
+  /* 1. les yeux */
+  if(y<sYeux.offsetHeight){
+    const p=avance(sYeux,H),z=mix(yeux.z,1,part(p,.10,.62)),q=1-part(p,.10,.62);
+    const tx=mix(yeux.x,W/2-(yeux.cx-yeux.x)*z,q),ty=mix(yeux.y,H*.40-(yeux.cy-yeux.y)*z,q);
+    photo.style.transform=`translate(${tx.toFixed(1)}px,${ty.toFixed(1)}px) scale(${z.toFixed(4)})`;
+    ouv=regard(t-t0);paupieres(ouv);
+    if(noir){const n=1-part(t-t0,700,1900);noir.style.opacity=n;if(!n){noir.remove();noir=null}}
+    $('#voile').style.opacity=$('#nuit').style.opacity=1-part(p,.12,.50);
+    const f=1-part(p,.03,.22);$('#dit1').style.opacity=f;$('#dit1').style.transform=`translateY(${(1-f)*-40}px)`;
+    $('#fleche').style.opacity=f*part(t-t0,2600,3200);
+    const g=part(p,.52,.74);$('#dit2').style.opacity=g;$('#dit2').style.transform=`translateY(${(1-g)*36}px)`;$('#ombre').style.opacity=g;
+  }
+  /* 2. les pattes marchent avec elle */
+  {const r=sPattes.getBoundingClientRect();if(r.top<H&&r.bottom>0){const lim=H*.70-r.top;[...piste.children].forEach((u,i)=>u.classList.toggle('on',pas[i]<lim))}}
+  /* 2 bis. le book : zoom lent puis la photo suivante glisse par-dessus */
+  {const r=sBook.getBoundingClientRect();if(r.top<H&&r.bottom>0){
+    const p=avance(sBook,H),g=part(p,.24,.48),a=part((H*.7-r.top)/(H*.45),0,1),c=part(p,.46,.58);
+    bk[0].im.style.transform=`scale(${mix(1.16,1.02,borne((H-r.top)/(H+(r.height-H)*.48))).toFixed(4)})`;
+    bk[0].el.style.transform=`scale(${(1-.07*g).toFixed(4)})`;
+    bk[0].tx.style.opacity=a;bk[0].tx.style.transform=`translateY(${((1-a)*-28).toFixed(1)}px)`;
+    bk[1].el.style.transform=`translateY(${((1-g)*100).toFixed(2)}%)`;
+    bk[1].im.style.transform=`scale(${mix(1.18,1.02,borne((p-.24)/.76)).toFixed(4)})`;
+    bk[1].tx.style.opacity=c;bk[1].tx.style.transform=`translateY(${((1-c)*40).toFixed(1)}px)`;
+  }}
+  {const r=sAv.getBoundingClientRect();if(r.top<H&&r.bottom>0){const a=part(avance(sAv,H),.12,.38);avS.style.opacity=a;avS.style.transform=`translateY(${((1-a)*20).toFixed(1)}px)`}}
+  /* 3. le reflex puis la mise au point */
+  {const r=sVis.getBoundingClientRect();if(r.top<H&&r.bottom>0){
+    const P=avance(sVis,H),o=1-part(P,.295,.34);
+    reflex.style.transform=`scale(${Math.pow(cam.S,part(P,.17,.31)).toFixed(3)})`;reflex.style.opacity=o;reflex.style.visibility=o?'visible':'hidden';
+    reflex.lastElementChild.style.opacity=1-part(P,.14,.19);
+    const p=borne((P-.34)/.66),net=part(p,.10,.44);
+    $('#flou2').style.opacity=1-part(p,.04,.28);$('#flou1').style.opacity=1-part(p,.20,.46);
+    const c=1-net,ox=Math.sin(p*46)*vis.cw*.24*c,oy=Math.cos(p*37)*vis.ch*.13*c,s=mix(1.900,1,net)*vis.t/60;
+    af.style.transform=`translate(${(vis.x+ox-30).toFixed(1)}px,${(vis.y+oy-30).toFixed(1)}px) scale(${s.toFixed(3)})`;
+    const ok=p>.44;if(ok!==pret){pret=ok;af.classList.toggle('net',ok);declic.classList.toggle('net',ok);$('#pt').classList.toggle('net',ok);declic.textContent=ok?'Déclencher':'Mise au point…'}
+    const f=Math.max(ferme,part(p,.80,.92)),R=Math.hypot(W,H)*.62;
+    irisP.setAttribute('d',f>0?trou(R*(1-f),f*1.500):'');
+    $('#fondu').style.opacity=part(p,.92,.985);
+  }}
+  /* 3 bis. le tirage sort, le cadre se pose, on l'accroche */
+  {const r=sTir.getBoundingClientRect();if(r.top<H&&r.bottom>0){
+    const p=avance(sTir,H),e=borne((p-.02)/.34),f=part(p,.46,.60);
+    const ty=tir.dep*(1-e),cp=-ty-tir.haut;$('#epreuve').style.transform=`translateY(${ty.toFixed(1)}px)`;$('#epreuve').style.clipPath=cp>0?`inset(${cp.toFixed(1)}px -40px -40px -40px)`:'none';
+    fente.style.transform=`translateY(${(-part(p,.38,.46)*260).toFixed(1)}%)`;
+    $('#baguette').style.opacity=f;$('#baguette').style.transform=`scale(${mix(1.4,1,f).toFixed(3)})`;
+    $('#ficelle').style.opacity=part(p,.66,.72);
+    $('#reflet i').style.transform=`translateX(${mix(-150,330,part(p,.60,.74)).toFixed(1)}%)`;
+    pose.style.transform=p>.66?`rotate(${(Math.sin((p-.66)*44)*3.400*(1-part(p,.66,.88))).toFixed(2)}deg)`:'';
+    caps[0].style.opacity=1-part(p,.36,.42);caps[1].style.opacity=part(p,.44,.49)*(1-part(p,.64,.69));caps[2].style.opacity=part(p,.70,.75);
+  }}
+  /* 3 ter. l'annonce reste à l'écran et ses phrases arrivent une à une */
+  {const r=sAnn.getBoundingClientRect();if(r.top<H&&r.bottom>0){const p=avance(sAnn,H);
+    lignes.forEach((l,i)=>{const a=part(p,.06+i*.19,.17+i*.19);l.style.opacity=a;l.style.transform=`translateY(${((1-a)*20).toFixed(1)}px)`})}}
+  /* 4. les cadres se balancent */
+  let bouge=false;
+  for(const c of tabs){c.v+=-c.a*c.k-c.v*.035+borne(dy,-60,60)*.0045*c.s;c.a=borne(c.a+c.v,-5,5);if(Math.abs(c.a)+Math.abs(c.v)>.01)bouge=true;c.el.style.transform=`rotate(${c.a.toFixed(2)}deg)`}
+  /* 5. Berlioz descend la tête en bas */
+  {const r=sDate.getBoundingClientRect();if(r.top<H&&r.bottom>0){const q=part((H-r.top)/H,.12,.72);const e=tape?Math.sin(borne((t-tape)/420)*Math.PI)*4:0;pendu.style.transform=`translateY(${(-(1-q)*92-3+e).toFixed(2)}%)`}}
+  requestAnimationFrame(image);
+}
+/* ---------- déclencheur ---------- */
+let son;
+function clac(){try{
+  son??=new(window.AudioContext||window.webkitAudioContext)();son.resume();
+  for(const [d,g,l] of [[0,.5,.035],[.085,.35,.05]]){const n=son.sampleRate*l|0,b=son.createBuffer(1,n,son.sampleRate),c=b.getChannelData(0);
+    for(let i=0;i<n;i++)c[i]=(Math.random()*2-1)*(1-i/n)**3;
+    const s=son.createBufferSource(),v=son.createGain(),f=son.createBiquadFilter();f.type='bandpass';f.frequency.value=2600;f.Q.value=.7;v.gain.value=g;s.buffer=b;s.connect(f).connect(v).connect(son.destination);s.start(son.currentTime+d)}
+}catch{}}
+declic.addEventListener('click',()=>{
+  if(pris)return;pris=true;clac();navigator.vibrate?.(25);
+  const but=()=>sTir.getBoundingClientRect().top+scrollY+2;
+  if(calme){scrollTo(0,but());pris=false;return}
+  const d=performance.now(),fl=$('#flash');
+  (function pas2(){const t=performance.now()-d;ferme=borne(t/150);
+    if(t<190)return requestAnimationFrame(pas2);
+    fl.style.transition='none';fl.style.opacity=1;scrollTo(0,but());
+    setTimeout(()=>{ferme=0;fl.style.transition='opacity 1.1s ease-out';fl.style.opacity=0;for(const c of tabs)c.v+=.9*c.s;setTimeout(()=>pris=false,900)},170);
+  })();
+});
+
+/* ---------- les dates ---------- */
+const TEL=atob('KzMzNjc4NzA5MzU0'),CLE='seance-berlioz-dates';
+const jour=$('#jour'),liste=$('#liste'),info=$('#info');
+const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const auj=iso(new Date());jour.min=auj;
+const lit=s=>{const[a,m,j]=s.split('-').map(Number);return new Date(a,m-1,j)};
+const dit=s=>lit(s).toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'}).replace(/ 1 /,' 1er ');
+const heure=$('#heure'),CLE2='seance-berlioz-creneaux';
+const MOMENTS={'':['',''],matin:['matin','matin'],aprem:['après-midi','après-midi'],soir:['en soirée','soirée']};
+const moment=m=>MOMENTS[m]||['à '+m,m];                                  // [dans le SMS, dans la liste]
+let dates=[];
+try{const v=JSON.parse(localStorage.getItem(CLE2)),o=JSON.parse(localStorage.getItem(CLE));       // anciennes dates sans horaire gardées
+  dates=(v||(o||[]).map(d=>d+'|')).filter(d=>/^\d{4}-\d\d-\d\d\|[a-z0-9]{0,6}$/.test(d)&&d.slice(0,10)>=auj)}catch{}
+const texte=()=>{const l=dates.map(d=>{const[j,m]=d.split('|');return 'le '+dit(j)+(m?' '+moment(m)[0]:'')}),f=l.length>1?l.slice(0,-1).join(', ')+' ou '+l.at(-1):l[0];
+  return `Salut Coti ! Berlioz et moi on est dispos ${f} pour la séance photo. Tu nous dis ce qui te va ?`};
+const vide=()=>$('#champ').classList.toggle('videe',!jour.value);
+jour.addEventListener('input',vide);jour.addEventListener('change',vide);
+jour.addEventListener('click',()=>{try{jour.showPicker?.()}catch{}});
+const rdv=$('#rdv'),colle=()=>{rdv.style.top=Math.min(0,innerHeight-rdv.offsetHeight)+'px'};
+function montre(){
+  vide();
+  dates=[...new Set(dates)].sort();try{localStorage.setItem(CLE2,JSON.stringify(dates))}catch{}
+  liste.replaceChildren(...dates.map(d=>{const[j,m]=d.split('|'),li=document.createElement('li'),s=document.createElement('span'),b=document.createElement('button');
+    s.textContent=dit(j);if(m){const h=document.createElement('small');h.textContent=moment(m)[1];s.append(h)}
+    b.type='button';b.textContent='×';b.setAttribute('aria-label','Retirer '+dit(j));b.onclick=()=>{dates=dates.filter(x=>x!==d);info.textContent='';montre()};li.append(s,b);return li}));
+  $('#apercu').hidden=!dates.length;
+  if(dates.length){const m=texte();$('#sms').textContent=m;$('#envoi').href=`https://wa.me/${TEL.slice(1)}?text=${encodeURIComponent(m)}`}
+  $('#plus').textContent=dates.length?'Ajouter un autre créneau':'Ajouter ce créneau';
+  colle();
+}
+$('#ajout').addEventListener('submit',e=>{e.preventDefault();const v=jour.value;
+  if(!v){info.textContent='Choisis d’abord un jour dans le calendrier.';try{jour.showPicker?.()}catch{}return}
+  if(v<auj){info.textContent='Ce jour est déjà passé.';return}
+  const c=v+'|'+heure.value;
+  if(dates.includes(c)){info.textContent='Ce créneau est déjà dans ta liste.';return}
+  dates.push(c);jour.value='';jour.blur();info.textContent='';tape=performance.now();montre()});
+$('#copie').addEventListener('click',async()=>{const b=$('#copie');try{await navigator.clipboard.writeText(texte());b.textContent='Message copié'}catch{b.textContent='Sélectionne le message au-dessus pour le copier'}setTimeout(()=>b.textContent='Copier le message',2600)});
+montre();
+
+/* ---------- départ ---------- */
+mesure();addEventListener('resize',()=>{if(scene.clientWidth!==W||Math.abs(scene.clientHeight-H)>1)mesure()});addEventListener('load',mesure);addEventListener('resize',colle);document.fonts?.ready.then(mesure);
+if(!calme)requestAnimationFrame(image);
+}
+</script>
+</body>
+</html>

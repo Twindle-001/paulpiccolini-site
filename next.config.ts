@@ -2,6 +2,22 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   trailingSlash: false,
+  // Page cadeau privée : fichier statique servi à /miaou (non indexée, hors sitemap)
+  async rewrites() {
+    return [{ source: "/miaou", destination: "/miaou/index.html" }];
+  },
+  async headers() {
+    return [
+      {
+        source: "/miaou/:path*",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow, noimageindex" }],
+      },
+      {
+        source: "/miaou",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow, noimageindex" }],
+      },
+    ];
+  },
   async redirects() {
     return [
       // Old WordPress URLs → new site equivalents
