@@ -100,7 +100,9 @@ const nextConfig: NextConfig = {
       {
         protocol: "https",
         hostname: "cdn.sanity.io",
-        pathname: "/images/**",
+        // Limité à notre projet Sanity : sans ça, le site optimiserait
+        // les images de n'importe quel projet hébergé sur cdn.sanity.io.
+        pathname: "/images/a8ul70gd/production/**",
       },
     ],
     // Sanity CDN handles format negotiation (AVIF/WebP) via auto=format,

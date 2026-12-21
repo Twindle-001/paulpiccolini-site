@@ -12,7 +12,7 @@
     "@sanity/image-url": "^2.0.3",
     "@sanity/vision": "^3.57.0",
     "framer-motion": "^11.15.0",
-    "next": "^15.1.0",
+    "next": "^15.5.31",
     "next-sanity": "^9.8.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
