@@ -301,9 +301,12 @@ img,svg{display:block}
 #sms{background:var(--iris);color:var(--poil)}
 #envoi{background:var(--iris);color:var(--poil)}
 #copie{color:var(--iris)}
-#fin{position:relative;z-index:1;height:100vh;height:100lvh;overflow:hidden;background:var(--nuit)}
-#fin::after{content:"";position:absolute;inset:38% 0 0;background:linear-gradient(transparent,#061d1ef2 70%)}
-#fin .bas{z-index:1}
+#fin{position:relative;z-index:1;height:100vh;height:100lvh;overflow:hidden;background:var(--iris);display:flex;flex-direction:column}
+#noel{flex:1;min-height:0;width:100%;overflow:visible;margin-top:calc(env(safe-area-inset-top,0px) + 8px)}
+#fin .bas{position:static;margin:26px var(--gx) var(--bas)}
+#boule{transform-origin:262px -700px}
+.anim #boule{animation:balance 3.4s ease-in-out infinite alternate}
+@keyframes balance{from{transform:rotate(-1.3deg)}to{transform:rotate(1.3deg)}}
 </style>
 <section id="date">
   <div id="rdv">
@@ -332,7 +335,17 @@ img,svg{display:block}
   <div class="cale"></div>
 </section>
 <section id="fin">
-  <img class="plein" src="/miaou/img/portrait.webp" alt="" loading="lazy" style="object-position:62% 30%">
+  <svg id="noel" viewBox="0 0 390 500" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Un chat vu de dos lève la patte vers une boule de Noël">
+    <g fill="#7fc0b8"><circle cx="52" cy="92" r="3" opacity=".55"/><circle cx="118" cy="30" r="2" opacity=".4"/><circle cx="338" cy="238" r="3" opacity=".5"/><circle cx="76" cy="236" r="2" opacity=".35"/><circle cx="352" cy="64" r="2" opacity=".4"/><circle cx="26" cy="352" r="2.500" opacity=".4"/><circle cx="170" cy="118" r="2" opacity=".35"/><circle cx="366" cy="392" r="2" opacity=".35"/></g>
+    <g id="boule"><path d="M262-700V96" stroke="#f0dfca" stroke-width="2" opacity=".7"/><rect x="254" y="94" width="16" height="12" rx="3" fill="#f0dfca"/><circle cx="262" cy="136" r="32" fill="#eda79b"/><path d="M244 124a22 22 0 0 1 14-10" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".55"/></g>
+    <ellipse cx="196" cy="482" rx="118" ry="9" fill="#061d1e" opacity=".55"/>
+    <g fill="#f0dfca" stroke="#f0dfca" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M252 460c58 8 82-30 56-58" fill="none" stroke-width="26"/>
+      <path d="M190 306c48 0 72 76 72 132 0 30-22 42-72 42s-72-12-72-42c0-56 24-132 72-132z" stroke-width="2"/>
+      <path d="M238 348c10-38 14-74 16-110" fill="none" stroke-width="22"/>
+      <g transform="rotate(7 190 290)"><ellipse cx="190" cy="276" rx="50" ry="42" stroke-width="2"/><path d="M150 256l-5-44 36 26z" stroke-width="7"/><path d="M230 256l5-44-36 26z" stroke-width="7"/></g>
+    </g>
+  </svg>
   <div class="bas"><h2>Joyeux Noël<br>Lucile</h2>
   <p>Garde ce lien. Après la séance tes photos t’attendront ici.</p>
   <p style="font-weight:800">Paul</p></div>
