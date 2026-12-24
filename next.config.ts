@@ -4,7 +4,10 @@ const nextConfig: NextConfig = {
   trailingSlash: false,
   // Page cadeau privée : fichier statique servi à /miaou (non indexée, hors sitemap)
   async rewrites() {
-    return [{ source: "/miaou", destination: "/miaou/index.html" }];
+    return [
+      { source: "/miaou", destination: "/miaou/index.html" },
+      { source: "/lucile", destination: "/miaou/index.html" },
+    ];
   },
   async headers() {
     return [
@@ -14,6 +17,10 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/miaou",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow, noimageindex" }],
+      },
+      {
+        source: "/lucile",
         headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow, noimageindex" }],
       },
     ];
